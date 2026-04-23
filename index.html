@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>周琳茹 | Personal Homepage</title>
+    <meta
+      name="description"
+      content="周琳茹的个人主页，聚焦品牌营销、内容营销广告、素材策略、AIGC 商业化运营与真实作品表达。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Lora:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Caveat:wght@600&family=Ma+Shan+Zheng&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+    <div class="ui-stream ui-stream-a" aria-hidden="true"></div>
+    <div class="ui-stream ui-stream-b" aria-hidden="true"></div>
+    <div class="ambient-dots" id="ambient-dots" aria-hidden="true"></div>
+    <div class="cursor-aura" id="cursor-aura" aria-hidden="true"></div>
+    <div class="progress-bar" aria-hidden="true"></div>
+
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换配色">
+      ○
+    </button>
+
+    <header class="site-header">
+      <a class="brand" href="#hero">
+        <span class="brand-title">ZHOU LINRU</span>
+        <span class="brand-sub">Personal Homepage</span>
+      </a>
+      <nav class="nav">
+        <a href="#career">经历</a>
+        <a href="#works">作品</a>
+        <a href="#ai-lab">方法</a>
+        <a href="#board">留言</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <div class="version-pill">
+        <span>当前版本保留中</span>
+        <strong>Personal V2</strong>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section reveal" id="hero">
+        <div class="hero-grid">
+          <div class="hero-main">
+            <p class="eyebrow">MEDIA PERSON / BRAND MARKETING / CONTENT MARKETING / AI READY</p>
+            <p class="serial">PERSONAL WINDOW FOR COLLEAGUES, INTERVIEWERS AND FRIENDS</p>
+            <h1>
+              周琳茹
+              <span>把品牌气质、内容表达、素材测试与结果意识，做成一条真正能落地的工作链路。</span>
+            </h1>
+            <p class="hero-copy">
+              我做品牌营销和内容营销广告，也做素材策略、投放复盘、数字人测试和 AIGC
+              工作流协同。这是一个给想认识我的同僚同行、面试官和朋友的窗口，不只看作品，也看方法、判断与人的气质。
+            </p>
+
+            <div class="role-focus">
+              <div class="role-focus-head">
+                <p>求职重点</p>
+                <span>把最想投的方向说清楚，也把最强的证明摆在前面。</span>
+              </div>
+              <div class="role-chips" id="role-chips"></div>
+              <div class="role-card" id="role-card"></div>
+            </div>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#career">先看百度经历</a>
+              <a class="button button-secondary" href="#works">再看精选作品</a>
+            </div>
+          </div>
+
+          <div class="hero-side">
+            <article class="shape-card portrait-card">
+              <div class="card-head">
+                <p>个人照片</p>
+                <span>正式头像、工作照或更有风格感的肖像都适合放这里。</span>
+              </div>
+              <div class="portrait-orbit">
+                <div class="life-orbit" aria-hidden="true">
+                  <span>媒体人</span>
+                  <span>品牌感</span>
+                  <span>内容力</span>
+                  <span>审美</span>
+                </div>
+                <label class="portrait-ring">
+                  <img id="portrait-image" alt="个人照片预览" loading="lazy" />
+                  <input id="portrait-input" type="file" accept="image/*" />
+                </label>
+              </div>
+              <div class="portrait-meta">
+                <strong id="portrait-label">周琳茹</strong>
+                <p>品牌营销 / 内容营销广告 / 素材策略 / AIGC 商业化运营</p>
+                <button id="portrait-reset" type="button">恢复默认头像</button>
+              </div>
+            </article>
+
+            <article class="shape-card life-lens-card">
+              <div class="card-head">
+                <p>人生常亮面</p>
+                <span>半透明的圆形视觉，留给长期稳定的气质而不是短暂情绪。</span>
+              </div>
+              <div class="life-lens">
+                <div class="lens-core">
+                  <strong>清醒</strong>
+                  <span>稳定、敏锐、能下场</span>
+                </div>
+                <div class="lens-tag lens-tag-a">品牌</div>
+                <div class="lens-tag lens-tag-b">内容</div>
+                <div class="lens-tag lens-tag-c">现场</div>
+                <div class="lens-tag lens-tag-d">判断</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof section reveal" id="career">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Baidu Focus</p>
+            <h2>百度经历和数据结果，是这页最先要被看见的信任锚点。</h2>
+          </div>
+          <p class="section-copy">
+            先把最硬的履历抬出来。这里不讲虚的“我会什么”，而是讲我做过什么、推进了什么、最后拿到了什么结果。
+          </p>
+        </div>
+
+        <div class="proof-grid">
+          <article class="shape-card baidu-spotlight">
+            <div class="spotlight-top">
+              <span class="company-pill">BAIDU</span>
+              <span class="spotlight-time">2023.10 - 2025.10</span>
+            </div>
+            <h3>百度 | 市场营销 - 采买组 / 内容组</h3>
+            <p class="spotlight-summary">
+              从品牌账号矩阵内容生产，到短视频素材投放策略，再到 AI 数字人测试和客服运营语料优化，我把“会表达”逐步升级成了“会放大价值”。
+            </p>
+            <ul class="spotlight-list">
+              <li>从 0 到 1 搭建短视频素材投放策略，首月打出 5 条原创跑量素材，单条消耗 3w+。</li>
+              <li>推动 AI 数字人素材进入规模化投放，数字人素材实际消耗占比提升到 46.7%。</li>
+              <li>统筹内容、采买、测试与复盘，让预算更紧时依然保持跑量能力提升。</li>
+              <li>长期关注 Agent、本地部署与 AIGC 工作流，强调能落地、能协同、能复用。</li>
+            </ul>
+          </article>
+
+          <div class="metric-grid" id="metric-grid"></div>
+        </div>
+
+        <div class="career-grid" id="career-grid"></div>
+      </section>
+
+      <section class="keywords section reveal">
+        <div class="keyword-wall" id="keyword-wall"></div>
+      </section>
+
+      <section class="works section reveal" id="works">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected Works</p>
+            <h2>先看最能说明职业能力的案例，再往后看真实的人味和审美。</h2>
+          </div>
+          <p class="section-copy">
+            作品区优先展示客户项目、主视觉视频、脚本与复盘、AI 实验与信息流内容。后面再放摄影、话剧、唱歌、辩论与生活化碎片，让整体有层次，也更像一个真实的人。
+          </p>
+        </div>
+
+        <div class="works-mosaic">
+          <article class="shape-card media-card wide-card" data-media-card>
+            <div class="card-head">
+              <p>主视觉视频</p>
+              <span>最适合放最能代表你节奏、气质和职业判断的视频成片。</span>
+            </div>
+            <button class="media-stage media-stage-video" type="button" aria-label="打开作品预览">
+              <div class="media-placeholder">
+                <strong>首屏代表作</strong>
+                <span>可以放品牌 campaign、客户成片、投放素材合集或个人 showreel。</span>
+              </div>
+              <video class="media-preview" muted loop playsinline preload="metadata"></video>
+            </button>
+            <div class="media-actions">
+              <label class="upload-button">
+                上传视频
+                <input class="media-input" type="file" accept="video/*" />
+              </label>
+              <button class="clear-button" type="button">清空</button>
+            </div>
+          </article>
+
+          <article class="shape-card media-card tall-card" data-media-card>
+            <div class="card-head">
+              <p>脚本 / 复盘</p>
+              <span>把方法论亮出来，能快速抬高可信度。</span>
+            </div>
+            <button class="media-stage" type="button" aria-label="打开作品预览">
+              <div class="media-placeholder">
+                <strong>复盘页截图位</strong>
+                <span>适合脚本拆解、镜头设计、数据复盘、测试结论与投放策略页面。</span>
+              </div>
+              <img class="media-preview" alt="作品预览" loading="lazy" />
+            </button>
+            <div class="media-actions">
+              <label class="upload-button">
+                上传图片
+                <input class="media-input" type="file" accept="image/*" />
+              </label>
+              <button class="clear-button" type="button">清空</button>
+            </div>
+          </article>
+
+          <article class="shape-card media-card rounded-square" data-media-card>
+            <div class="card-head">
+              <p>AI 数字人实验</p>
+              <span>不是概念展示，而是实际测试痕迹。</span>
+            </div>
+            <button class="media-stage" type="button" aria-label="打开作品预览">
+              <div class="media-placeholder">
+                <strong>测试画面位</strong>
+                <span>适合放数字人口播封面、脚本对照、参数测试、优化前后对照图。</span>
+              </div>
+              <img class="media-preview" alt="作品预览" loading="lazy" />
+            </button>
+            <div class="media-actions">
+              <label class="upload-button">
+                上传图片
+                <input class="media-input" type="file" accept="image/*" />
+              </label>
+              <button class="clear-button" type="button">清空</button>
+            </div>
+          </article>
+
+          <article class="shape-card media-card wide-soft-card" data-media-card>
+            <div class="card-head">
+              <p>客户项目 / 宣传片</p>
+              <span>适合放政企项目、客户成片或更正式的商业案例。</span>
+            </div>
+            <button class="media-stage" type="button" aria-label="打开作品预览">
+              <div class="media-placeholder">
+                <strong>客户证明位</strong>
+                <span>中石油、国家电网或更完整的客户项目，都适合在这里集中呈现。</span>
+              </div>
+              <img class="media-preview" alt="作品预览" loading="lazy" />
+            </button>
+            <div class="media-actions">
+              <label class="upload-button">
+                上传图片
+                <input class="media-input" type="file" accept="image/*" />
+              </label>
+              <button class="clear-button" type="button">清空</button>
+            </div>
+          </article>
+
+          <article class="shape-card media-card feed-card" data-media-card>
+            <div class="card-head">
+              <p>信息流内容</p>
+              <span>留给更接地气、更有跑量意识的短平快内容。</span>
+            </div>
+            <button class="media-stage media-stage-video" type="button" aria-label="打开作品预览">
+              <div class="media-placeholder">
+                <strong>信息流视频位</strong>
+                <span>适合热点切片、口播片段、转化向内容、素材合集和实验短片。</span>
+              </div>
+              <video class="media-preview" muted loop playsinline preload="metadata"></video>
+            </button>
+            <div class="media-actions">
+              <label class="upload-button">
+                上传视频
+                <input class="media-input" type="file" accept="video/*" />
+              </label>
+              <button class="clear-button" type="button">清空</button>
+            </div>
+          </article>
+
+          <article class="shape-card photo-polaroid-card">
+            <div class="card-head">
+              <p>摄影</p>
+              <span>让镜头感、观察力和偏好自然露出来。</span>
+            </div>
+            <div class="polaroid-stage" id="polaroid-stage"></div>
+          </article>
+
+          <article class="shape-card ticket-card">
+            <div class="card-head">
+              <p>话剧票根</p>
+              <span>每一张都可翻面，背后是一句短评。</span>
+            </div>
+            <div class="ticket-stack" id="ticket-stack"></div>
+          </article>
+        </div>
+
+        <div class="life-gallery">
+          <article class="shape-card radio-card">
+            <div class="card-head">
+              <p>声音档案</p>
+              <span>做成真正能撑住版面的电台 / 唱片机视觉。</span>
+            </div>
+            <div class="radio-stage">
+              <div class="vinyl-wrap">
+                <div class="vinyl-record"></div>
+                <div class="vinyl-label">LINRU FM</div>
+                <div class="vinyl-arm"></div>
+              </div>
+              <div class="radio-display">
+                <strong>LIVE FROM DESK 03</strong>
+                <span>voice note / rehearsal / private playlist</span>
+              </div>
+            </div>
+            <button class="radio-button" id="radio-toggle" type="button">打开电台</button>
+            <div class="radio-player" id="radio-player">
+              <label class="upload-button">
+                上传音频
+                <input id="audio-input" type="file" accept="audio/*" />
+              </label>
+              <audio id="audio-player" controls preload="none"></audio>
+              <p>可以放歌声片段、短播客、自述或一句有辨识度的声音样本。</p>
+            </div>
+          </article>
+
+          <article class="shape-card debate-card">
+            <div class="card-head">
+              <p>辩论</p>
+              <span>表达、反应和节奏感，不只来自工作，也来自很早的训练。</span>
+            </div>
+            <div class="game-card">
+              <span class="game-label">BEST DEBATER</span>
+              <strong>最佳辩手</strong>
+              <p>院辩论赛两次获得最佳辩手。表达、拆解、即时反应和现场气压感，一直是我的底层能力。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="ai-lab section reveal" id="ai-lab">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Method & Tools</p>
+            <h2>AI 在这里不是主角，而是让我把内容工作做得更快、更稳、更可复用的方法组件。</h2>
+          </div>
+          <p class="section-copy">
+            真正重要的是判断、审美、叙事、执行与结果意识。AI 工具、Agent 和数字人实验，只是这些能力被放大的方式。
+          </p>
+        </div>
+
+        <div class="ability-grid">
+          <article class="shape-card ability-card">
+            <p>内容策略</p>
+            <h3>会判断什么值得做，也会把内容做成结构。</h3>
+          </article>
+          <article class="shape-card ability-card">
+            <p>品牌营销</p>
+            <h3>能守住品牌调性，也懂得让表达更有记忆点。</h3>
+          </article>
+          <article class="shape-card ability-card">
+            <p>投放理解</p>
+            <h3>不是只会画面，会把测试、跑量与复盘一起考虑。</h3>
+          </article>
+          <article class="shape-card ability-card">
+            <p>AI 协同</p>
+            <h3>会试新工具，但更重视它能不能进入真实工作流。</h3>
+          </article>
+        </div>
+
+        <div class="ai-lab-grid">
+          <div class="toolchain-dashboard" id="toolchain-dashboard"></div>
+
+          <article class="shape-card ai-console-card">
+            <div class="card-head">
+              <p>个性坐标</p>
+              <span>把工作特质做成更轻一点、更好记的表达。</span>
+            </div>
+            <div class="sbti-showcase">
+              <article class="sbti-figure-card">
+                <div class="sbti-card-head">你的工作人格类型是</div>
+                <strong>有票者</strong>
+                <span>EVTYP-er</span>
+                <p>Everything 有票。无论演唱会、话剧、音乐剧、脱口秀还是电影，总想把好内容真正看到现场。</p>
+              </article>
+              <div class="sbti-list" id="sbti-list"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="board section reveal" id="board">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Comments & Notes</p>
+            <h2>别人怎么记住我，也应该是这页的一部分。</h2>
+          </div>
+          <p class="section-copy">
+            这一面既能看到他人对我的评价，也能留下你此刻的印象。想轻一点、真一点、有人味一点，所以它被做成了会互动的留言墙。
+          </p>
+        </div>
+
+        <div class="board-layout">
+          <article class="shape-card corkboard-card">
+            <div class="corkboard" id="corkboard"></div>
+          </article>
+
+          <article class="shape-card runway-card">
+            <div class="card-head">
+              <p>访客留言</p>
+              <span>输入一句话，纸飞机会飞过去，最后贴成新的便签。</span>
+            </div>
+            <div class="runway-stage" id="runway-stage">
+              <div class="plane-layer" id="plane-layer"></div>
+            </div>
+            <form class="plane-form" id="plane-form">
+              <input
+                id="plane-input"
+                name="message"
+                maxlength="26"
+                placeholder="写一句你看完这页后的感觉"
+                autocomplete="off"
+              />
+              <button type="submit">发射</button>
+            </form>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section reveal" id="contact">
+        <article class="shape-card contact-card">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>如果你在找一个能把品牌气质、内容生产、投放结果和 AI 协同串起来的人，可以来聊。</h2>
+          </div>
+          <div class="contact-meta">
+            <a href="tel:15906195237">159 0619 5237</a>
+            <a href="mailto:1071013846@qq.com">1071013846@qq.com</a>
+            <span>求职重点：素材策略负责人 / AIGC 商业化运营 / 效果营销统筹</span>
+            <span>关键词：百度营销、品牌账号矩阵、爆款素材、数字人测试、AI 工作流、降本增效</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <dialog class="preview-modal" id="preview-modal">
+      <button class="modal-close" id="modal-close" aria-label="关闭预览">×</button>
+      <div class="modal-body" id="modal-body"></div>
+    </dialog>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
